@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/UdayRaj2003/Practice-DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0042-trapping-rain-water](https://github.com/UdayRaj2003/Practice-DSA/tree/master/0042-trapping-rain-water) |
 | [0057-insert-interval](https://github.com/UdayRaj2003/Practice-DSA/tree/master/0057-insert-interval) |
+| [0198-house-robber](https://github.com/UdayRaj2003/Practice-DSA/tree/master/0198-house-robber) |
 | [0486-predict-the-winner](https://github.com/UdayRaj2003/Practice-DSA/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/UdayRaj2003/Practice-DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [1301-number-of-paths-with-max-score](https://github.com/UdayRaj2003/Practice-DSA/tree/master/1301-number-of-paths-with-max-score) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/UdayRaj2003/Practice-DSA/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/UdayRaj2003/Practice-DSA/tree/master/0070-climbing-stairs) |
+| [0198-house-robber](https://github.com/UdayRaj2003/Practice-DSA/tree/master/0198-house-robber) |
 | [0486-predict-the-winner](https://github.com/UdayRaj2003/Practice-DSA/tree/master/0486-predict-the-winner) |
 | [1301-number-of-paths-with-max-score](https://github.com/UdayRaj2003/Practice-DSA/tree/master/1301-number-of-paths-with-max-score) |
 | [1406-stone-game-iii](https://github.com/UdayRaj2003/Practice-DSA/tree/master/1406-stone-game-iii) |
