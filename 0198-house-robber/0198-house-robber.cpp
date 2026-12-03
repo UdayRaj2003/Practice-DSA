@@ -1,28 +1,21 @@
-
 class Solution {
 public:
-    int f(vector<int>& nums, int i, vector<int>& dp) {
-
-        if (i >= nums.size()) {
-            return 0;
-        }
-
-        if (dp[i] != -1) {
-            return dp[i];
-        } 
-        int op1 = nums[i] + f(nums, i + 2, dp);
- 
-        int op2 = f(nums, i + 1, dp);
-
-        return dp[i] = max(op1, op2);
-    }
-
     int rob(vector<int>& nums) {
 
-        int n = nums.size();
+        int prev1 = 0;
+        int prev2 = 0;
 
-        vector<int> dp(n, -1);
+        for (int money : nums) {
 
-        return f(nums, 0, dp);
+            int rob = money + prev2;
+            int skip = prev1;
+
+            int curr = max(rob, skip);
+
+            prev2 = prev1;
+            prev1 = curr;
+        }
+
+        return prev1;
     }
 };
